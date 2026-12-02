@@ -20,6 +20,8 @@ public class E08t5 {
         
         //Comprobar si es par o impar
         EsPar.esPar(num);
+        
+       
     }
     
 }
