@@ -42,7 +42,6 @@ public class Fecha {
         this.anio = anio;
     }
 
-    // Devuelve la fecha con el formato dd/mm/aaaa
     public String mostrarConFormato() {
         String textoDia = "" + dia;
         String textoMes = "" + mes;

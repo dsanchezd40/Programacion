@@ -3,11 +3,11 @@ package e23t5;
 public class E23t5 {
 
     public static void main(String[] args) {
-        // Objetos creados con el constructor que recibe los parámetros
+        
         Taxi taxi1 = new Taxi("1234ABC", "Toyota Prius", 122, 550);
         Autobus autobus1 = new Autobus("5678DEF", "Mercedes Citaro", 299, 60);
 
-        // Objetos creados con el constructor por defecto y rellenados con los set
+        
         Taxi taxi2 = new Taxi();
         taxi2.setMatricula("9012GHI");
         taxi2.setModelo("Skoda Octavia");

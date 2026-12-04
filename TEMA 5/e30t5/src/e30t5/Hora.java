@@ -31,7 +31,6 @@ public class Hora {
         this.minuto = minuto;
     }
 
-    // Devuelve la hora con el formato hh:mm
     public String mostrarConFormato() {
         String textoHora = "" + hora;
         String textoMinuto = "" + minuto;

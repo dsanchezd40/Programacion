@@ -22,7 +22,6 @@ public class Taxi extends Vehiculo {
         this.numeroLicencia = numeroLicencia;
     }
 
-    @Override
     public void mostrarInformacion() {
         System.out.println("--- TAXI ---");
         super.mostrarInformacion();

@@ -12,18 +12,18 @@ public class E25t5 {
     public static int pedirEntero(Scanner entrada, String mensaje) {
         System.out.println(mensaje);
         int numero = entrada.nextInt();
-        entrada.nextLine(); // Limpia el salto de línea
+        entrada.nextLine(); 
         return numero;
     }
 
     public static double pedirDecimal(Scanner entrada, String mensaje) {
         System.out.println(mensaje);
         double numero = entrada.nextDouble();
-        entrada.nextLine(); // Limpia el salto de línea
+        entrada.nextLine(); 
         return numero;
     }
 
-    // La capacidad del disco duro debe ser múltiplo de 5
+    
     public static int pedirDiscoDuro(Scanner entrada) {
         int disco;
         do {
